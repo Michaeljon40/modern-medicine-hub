@@ -24,15 +24,20 @@ Gmail (the Google permission <code>gmail.readonly</code>). It cannot send, draft
 label your email, and it does not request any other Google data.</p>
 
 <h2>What we keep</h2>
-<p>The hub looks at new messages and keeps only those that are about company purchasing or
-company business - for example orders, purchase orders, invoices, quotes, receipts, shipping and
-delivery notices, vendor messages, and messages from coworkers at your company. For those it
-stores the sender, recipients, subject, date and Google's short preview snippet. It does not
-store message bodies or attachments, and everything else in your mailbox is never stored.</p>
+<p>The hub looks at new messages (not promotions, social, forums, chats or spam) and keeps only
+those that are company business - for example orders, purchase orders, invoices, quotes,
+shipping, vendors, maintenance, contractors, projects, operations, compliance, coworkers, and
+meeting notes. To decide, an AI assistant used by the company reads the message text at that
+moment; messages it judges personal or of no business value are deleted from the hub and never
+kept. For kept messages the hub stores the sender, recipients, subject, date, Google's short
+preview snippet and a short summary; meeting notes sent by email are kept in full in the
+company's meeting log. It does not store attachments.</p>
 
 <h2>How it is used</h2>
-<p>Kept messages are shown to the company's operations management so purchasing and company
-updates are tracked in one place. They are not sold, not used for advertising, not used to train
+<p>Kept messages are shown to the company's operations management so company updates are
+tracked in one place. A short, non-personal note about a kept message may be added to the
+company's Monday boards or posted in the relevant company Slack channel. Messages about HR, pay,
+legal matters or anyone's health are kept for the company owner only and never posted. They are not sold, not used for advertising, not used to train
 AI models, and not shared outside the company.</p>
 <p>The hub's use of information received from Google APIs adheres to the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
